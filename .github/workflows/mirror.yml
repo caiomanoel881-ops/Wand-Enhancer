@@ -10,7 +10,7 @@ on:
 
 jobs:
   mirror:
-    if: github.repository == 'k1tbyte/Wand-Enhancer'
+    if: #
     runs-on: ubuntu-latest
     permissions:
       contents: read

@@ -1,4 +1,4 @@
-@echo off
+@echo on
 setlocal
 
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0build.ps1" %*
